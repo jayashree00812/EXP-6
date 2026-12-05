@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="442" height="555" alt="image" src="https://github.com/user-attachments/assets/ddc85797-ac4c-4b43-9bed-0b2e21d7fcae" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 9 27 06 PM" src="https://github.com/user-attachments/assets/314bb5e4-1967-4218-b294-9a109eb0790c" />
 
 
 **Figure 1:** LVDT – construction and circuit diagram
@@ -70,8 +70,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
-<img width="576" height="311" alt="image" src="https://github.com/user-attachments/assets/893da95e-c2df-4fd5-8d3f-92f8e5839a70" />
-
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-05 at 9 27 07 PM" src="https://github.com/user-attachments/assets/c4b1472b-0346-437c-919c-3309c506c721" />
 
 
 
@@ -87,7 +86,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="432" height="580" alt="image" src="https://github.com/user-attachments/assets/9bfcdedc-4c36-408f-af78-2ca0e8f59828" />
+<img width="1072" height="1598" alt="WhatsApp Image 2026-12-05 at 9 27 07 PM (1)" src="https://github.com/user-attachments/assets/f5d51b7a-3af1-409a-ad70-2bb0c745f6e1" />
 
 
 **Figure 4:** LVDT characteristics
